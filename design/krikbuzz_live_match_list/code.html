@@ -1,0 +1,379 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krikbuzz Live — Match List</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'on-accent': '#081329',
+        'primary': '#FFC174',
+        'on-primary': '#472A00',
+        'primary-container': '#F59E0B',
+        'on-primary-container': '#081329',
+        'secondary': '#BCC6E4',
+        'on-secondary': '#101B31',
+        'secondary-container': '#1F2A41',
+        'on-secondary-container': '#EDF0FF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#081329',
+        'on-background': '#EDF0FF',
+        'surface': '#081329',
+        'surface-container-lowest': '#030D23',
+        'surface-container-low': '#101B31',
+        'surface-container': '#151F36',
+        'surface-container-high': '#1F2A41',
+        'surface-container-highest': '#2A344C',
+        'on-surface': '#EDF0FF',
+        'on-surface-variant': '#A1ABC8',
+        'outline': '#6D7791',
+        'outline-variant': '#263047',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'touch-min': '44px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'feed-insert': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'feed-insert': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'feed-insert': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col border-x border-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-20 bg-surface-container-low border-b border-outline-variant px-gutter-lg py-gutter-xs flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" class="shrink-0">
+          <rect x="2" y="2" width="12" height="12" rx="2" stroke="#F59E0B" stroke-width="1.5"></rect>
+          <line x1="6" y1="4" x2="6" y2="12" stroke="#EDF0FF" stroke-width="1.5"></line>
+          <line x1="10" y1="4" x2="10" y2="12" stroke="#EDF0FF" stroke-width="1.5"></line>
+          <line x1="5" y1="4" x2="11" y2="4" stroke="#F59E0B" stroke-width="1.5"></line>
+        </svg>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tracking-wide">
+          KRIKBUZZ <span class="text-primary">LIVE</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+          MATCHES
+        </span>
+      </div>
+
+      <span data-component-id="badge-status-live" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-primary">
+        <span class="w-2 h-2 rounded-full bg-accent"></span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Live</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg bg-surface">
+
+      <!-- State Switcher: Matches, Loading, Empty, Error -->
+      <div class="flex items-center justify-between gap-gutter-xs p-gutter-xs rounded-lg bg-surface-container-low border border-outline-variant" role="group" aria-label="Match list state">
+        <button type="button" data-list-state="matches" class="flex-1 min-h-touch-min px-gutter-sm rounded bg-primary-container text-on-primary-container font-label text-label-sm">Matches</button>
+        <button type="button" data-list-state="loading" class="flex-1 min-h-touch-min px-gutter-sm rounded text-on-surface-variant hover:text-on-surface font-label text-label-sm">Loading</button>
+        <button type="button" data-list-state="empty" class="flex-1 min-h-touch-min px-gutter-sm rounded text-on-surface-variant hover:text-on-surface font-label text-label-sm">Empty</button>
+        <button type="button" data-list-state="error" class="flex-1 min-h-touch-min px-gutter-sm rounded text-on-surface-variant hover:text-on-surface font-label text-label-sm">Error</button>
+      </div>
+
+      <!-- State 1: Populated Match List -->
+      <section id="view-matches" class="flex flex-col gap-gutter-sm" aria-label="Live and upcoming matches">
+
+        <!-- Live Match Card 1 -->
+        <a href="#live-ind-aus" class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant hover:border-accent flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2ND T20I · MCG</span>
+            <span data-component-id="badge-status-live" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-primary">
+              <span class="w-2 h-2 rounded-full bg-accent"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Live</span>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-baseline justify-between">
+              <div class="flex items-center gap-gutter-sm">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+                  <polygon points="12,2 22,8 19,20 5,20 2,8" fill="#1F2A41" stroke="#F59E0B" stroke-width="1.5"></polygon>
+                  <circle cx="12" cy="12" r="3" fill="#F59E0B"></circle>
+                </svg>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">IND</span>
+              </div>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface tabular-nums">168/4</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">(17.2)</span>
+              </div>
+            </div>
+            <div class="flex items-baseline justify-between">
+              <div class="flex items-center gap-gutter-sm">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+                  <rect x="3" y="3" width="18" height="18" rx="4" fill="#101B31" stroke="#6D7791" stroke-width="1.5"></rect>
+                  <polygon points="12,6 17,12 12,18 7,12" fill="#BCC6E4"></polygon>
+                </svg>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-variant">AUS</span>
+              </div>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-variant tabular-nums">195/6</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">(20.0)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">IND need 28 off 16 balls</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+        </a>
+
+        <!-- Live Match Card 2 -->
+        <a href="#live-eng-sa" class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant hover:border-accent flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">3RD ODI · LORD&#39;S</span>
+            <span data-component-id="badge-status-live" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-primary">
+              <span class="w-2 h-2 rounded-full bg-accent"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Live</span>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-baseline justify-between">
+              <div class="flex items-center gap-gutter-sm">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+                  <circle cx="12" cy="12" r="9" fill="#1F2A41" stroke="#F59E0B" stroke-width="1.5"></circle>
+                  <line x1="12" y1="6" x2="12" y2="18" stroke="#F59E0B" stroke-width="1.5"></line>
+                  <line x1="6" y1="12" x2="18" y2="12" stroke="#F59E0B" stroke-width="1.5"></line>
+                </svg>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">ENG</span>
+              </div>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface tabular-nums">214/5</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">(38.4)</span>
+              </div>
+            </div>
+            <div class="flex items-baseline justify-between">
+              <div class="flex items-center gap-gutter-sm">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+                  <polygon points="12,3 21,19 3,19" fill="#101B31" stroke="#6D7791" stroke-width="1.5"></polygon>
+                  <circle cx="12" cy="14" r="2.5" fill="#BCC6E4"></circle>
+                </svg>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-variant">SA</span>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Yet to bat</span>
+            </div>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">CRR 5.53 · England elected to bat</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+        </a>
+
+        <!-- Upcoming Match Card -->
+        <a href="#upcoming-nz-pak" class="p-gutter-lg rounded-lg bg-surface-container-low border border-outline-variant hover:border-accent flex flex-col gap-gutter-sm transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">1ST T20I · EDEN PARK</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">19:30 IST</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">NZ vs PAK</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Upcoming</span>
+          </div>
+        </a>
+
+      </section>
+
+      <!-- State 2: Loading Skeleton -->
+      <section id="view-loading" hidden class="flex flex-col gap-gutter-sm" aria-label="Loading matches">
+        <div class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-md animate-pulse">
+          <div class="flex items-center justify-between">
+            <div class="h-3 w-24 rounded bg-surface-container-highest"></div>
+            <div class="h-5 w-14 rounded bg-surface-container-highest"></div>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <div class="h-6 w-12 rounded bg-surface-container-highest"></div>
+              <div class="h-7 w-24 rounded bg-surface-container-highest"></div>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="h-5 w-12 rounded bg-surface-container-highest"></div>
+              <div class="h-5 w-20 rounded bg-surface-container-highest"></div>
+            </div>
+          </div>
+          <div class="pt-gutter-sm border-t border-outline-variant">
+            <div class="h-3 w-36 rounded bg-surface-container-highest"></div>
+          </div>
+        </div>
+
+        <div class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-md animate-pulse">
+          <div class="flex items-center justify-between">
+            <div class="h-3 w-28 rounded bg-surface-container-highest"></div>
+            <div class="h-5 w-14 rounded bg-surface-container-highest"></div>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <div class="h-6 w-12 rounded bg-surface-container-highest"></div>
+              <div class="h-7 w-24 rounded bg-surface-container-highest"></div>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="h-5 w-12 rounded bg-surface-container-highest"></div>
+              <div class="h-5 w-20 rounded bg-surface-container-highest"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- State 3: Empty State -->
+      <section id="view-empty" hidden class="p-gutter-xl rounded-lg bg-surface-container-low border border-outline-variant flex flex-col items-center text-center gap-gutter-md">
+        <span class="material-symbols-outlined text-headline-lg-mobile text-on-surface-variant" aria-hidden="true">sports_cricket</span>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+            No live matches right now
+          </h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Check back before the toss for live ball-by-ball coverage and predictions.
+          </p>
+        </div>
+        <button type="button" data-reset-matches class="min-h-touch-min px-gutter-lg rounded-lg bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg">
+          <span data-design-text-token="label-lg">Refresh Matches</span>
+        </button>
+      </section>
+
+      <!-- State 4: Error State with Retry Button -->
+      <section id="view-error" hidden class="p-gutter-xl rounded-lg bg-surface-container-low border border-error flex flex-col items-center text-center gap-gutter-md">
+        <span class="material-symbols-outlined text-headline-lg-mobile text-error" aria-hidden="true">wifi_off</span>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+            Unable to load matches
+          </h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            The match feed timed out. Check your connection and try again.
+          </p>
+        </div>
+        <button type="button" id="retry-btn" class="min-h-touch-min px-gutter-lg rounded-lg bg-primary-container text-on-primary-container font-label text-label-lg">
+          <span data-design-text-token="label-lg">Retry</span>
+        </button>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var btns = Array.prototype.slice.call(document.querySelectorAll('[data-list-state]'));
+      var views = {
+        matches: document.getElementById('view-matches'),
+        loading: document.getElementById('view-loading'),
+        empty: document.getElementById('view-empty'),
+        error: document.getElementById('view-error')
+      };
+
+      function setView(target) {
+        btns.forEach(function (b) {
+          var active = b.getAttribute('data-list-state') === target;
+          b.className = active
+            ? 'flex-1 min-h-touch-min px-gutter-sm rounded bg-primary-container text-on-primary-container font-label text-label-sm'
+            : 'flex-1 min-h-touch-min px-gutter-sm rounded text-on-surface-variant hover:text-on-surface font-label text-label-sm';
+        });
+        Object.keys(views).forEach(function (key) {
+          if (key === target) {
+            views[key].removeAttribute('hidden');
+          } else {
+            views[key].setAttribute('hidden', '');
+          }
+        });
+      }
+
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          setView(b.getAttribute('data-list-state'));
+        });
+      });
+
+      var retryBtn = document.getElementById('retry-btn');
+      if (retryBtn) {
+        retryBtn.addEventListener('click', function () {
+          setView('matches');
+        });
+      }
+
+      var resetBtn = document.querySelector('[data-reset-matches]');
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          setView('matches');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krikbuzz Live — Caught Up 6 Balls</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'on-accent': '#081329',
+        'primary': '#FFC174',
+        'on-primary': '#472A00',
+        'primary-container': '#F59E0B',
+        'on-primary-container': '#081329',
+        'secondary': '#BCC6E4',
+        'on-secondary': '#101B31',
+        'secondary-container': '#1F2A41',
+        'on-secondary-container': '#EDF0FF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#081329',
+        'on-background': '#EDF0FF',
+        'surface': '#081329',
+        'surface-container-lowest': '#030D23',
+        'surface-container-low': '#101B31',
+        'surface-container': '#151F36',
+        'surface-container-high': '#1F2A41',
+        'surface-container-highest': '#2A344C',
+        'on-surface': '#EDF0FF',
+        'on-surface-variant': '#A1ABC8',
+        'outline': '#6D7791',
+        'outline-variant': '#263047',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'touch-min': '44px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'feed-insert': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'feed-insert': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'feed-insert': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col border-x border-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Night-Stadium Scoreboard -->
+    <header class="sticky top-0 z-20 bg-surface-container-low border-b border-outline-variant">
+      <div class="flex items-center justify-between px-gutter-lg py-gutter-xs border-b border-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" class="shrink-0">
+            <rect x="2" y="2" width="12" height="12" rx="2" stroke="#F59E0B" stroke-width="1.5"></rect>
+            <line x1="6" y1="4" x2="6" y2="12" stroke="#EDF0FF" stroke-width="1.5"></line>
+            <line x1="10" y1="4" x2="10" y2="12" stroke="#EDF0FF" stroke-width="1.5"></line>
+            <line x1="5" y1="4" x2="11" y2="4" stroke="#F59E0B" stroke-width="1.5"></line>
+          </svg>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tracking-wide">
+            KRIKBUZZ <span class="text-primary">LIVE</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+            2ND T20I · MCG
+          </span>
+        </div>
+
+        <span role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-primary">
+          <span class="w-2 h-2 rounded-full bg-accent"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Live</span>
+        </span>
+      </div>
+
+      <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="p-gutter-lg rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0">
+                <polygon points="12,2 22,8 19,20 5,20 2,8" fill="#1F2A41" stroke="#F59E0B" stroke-width="1.5"></polygon>
+                <circle cx="12" cy="12" r="3" fill="#F59E0B"></circle>
+              </svg>
+              <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-primary">IND</span>
+              <span data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface tabular-nums">168/4</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">(17.2)</span>
+            </div>
+            <div class="flex flex-col items-end">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">AUS 195/6</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">Need 28 off 16</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+            <div class="flex items-center gap-gutter-lg">
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">CRR</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">9.69</span>
+              </div>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">RRR</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums">10.50</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">P&#39;ship 14 (5)</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs overflow-x-auto pb-gutter-xs" aria-label="Last 6 balls">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-on-surface tabular-nums shrink-0">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">1</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">RUN</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant tabular-nums shrink-0">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">0</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">DOT</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container tabular-nums shrink-0">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">6</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">SIX</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-error-container text-on-error-container shrink-0">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">W</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">WKT</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container border border-dashed border-outline text-secondary tabular-nums shrink-0">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">WD</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">WIDE</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-highest border border-accent text-primary tabular-nums shrink-0">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">4</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">FOUR</span>
+          </span>
+        </div>
+      </div>
+
+      <nav aria-label="Match centre sections">
+        <div role="tablist" aria-label="Match centre views" class="flex items-stretch justify-between border-t border-outline-variant bg-surface-container-lowest px-gutter-xs">
+          <button role="tab" aria-selected="true" tabindex="0" class="min-h-touch-min px-gutter-sm flex items-center justify-center border-b-2 border-accent text-primary whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Feed</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-touch-min px-gutter-sm flex items-center justify-center border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Predict</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-touch-min px-gutter-sm flex items-center justify-center border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Leaderboard</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-touch-min px-gutter-sm flex items-center justify-center border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Chat</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-touch-min px-gutter-sm flex items-center justify-center border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Ask</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-sm bg-surface">
+      <!-- Caught Up 6 Balls Banner -->
+      <div role="status" class="p-gutter-md rounded-lg bg-surface-container-high border border-accent flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tabular-nums">Caught up · 6 balls</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">16.4 to 17.2 synced live</span>
+          </div>
+        </div>
+        <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums shrink-0">
+          +6 new
+        </span>
+      </div>
+
+      <!-- 6 Caught-Up Balls -->
+      <ul class="flex flex-col gap-gutter-sm">
+        <li class="p-gutter-lg rounded-lg bg-surface-container border border-accent flex items-start gap-gutter-md">
+          <div class="flex flex-col items-start gap-gutter-xs shrink-0 w-20">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums">17.2</span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-highest border border-accent text-primary tabular-nums">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">4</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">FOUR</span>
+            </span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+            Starc to Suryakumar, whipped off the pads past deep square leg for four.
+          </p>
+        </li>
+
+        <li class="p-gutter-lg rounded-lg bg-surface-container-low border border-outline-variant flex items-start gap-gutter-md">
+          <div class="flex flex-col items-start gap-gutter-xs shrink-0 w-20">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">17.1b</span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container border border-dashed border-outline text-secondary tabular-nums">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">WD</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">WIDE</span>
+            </span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+            Starc to Suryakumar, angled down leg past the tramline, called wide.
+          </p>
+        </li>
+
+        <li class="p-gutter-lg rounded-lg bg-surface-container-low border border-outline-variant flex items-start gap-gutter-md">
+          <div class="flex flex-col items-start gap-gutter-xs shrink-0 w-20">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">17.1</span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-on-surface tabular-nums">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">1</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">RUN</span>
+            </span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+            Starc to Rinku, pushed into the gap at cover for a quick single.
+          </p>
+        </li>
+
+        <li class="p-gutter-lg rounded-lg bg-surface-container-low border border-outline-variant flex items-start gap-gutter-md">
+          <div class="flex flex-col items-start gap-gutter-xs shrink-0 w-20">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">16.6</span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-error-container text-on-error-container">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">W</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">WKT</span>
+            </span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+            Cummins to Hardik, mistimed lofted drive, caught at long-on!
+          </p>
+        </li>
+      </ul>
+    </main>
+  </div>
+
+
+</body></html>
